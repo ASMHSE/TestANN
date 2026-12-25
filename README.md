@@ -1,2 +1,2 @@
 # TestANN
-Application to test Tensor's Artiicial Neural Network
+Application to test Tensor's Artificial Neural Networks ([TnsrMath](https://github.com/ASMHSE/TnsrMath))
