@@ -60,7 +60,7 @@ NetInitiation   equ 0
     NetFuncHardswish equ 1
     NetFuncRelu      equ 2
     NetFuncTanH      equ 3
-NetFunction     equ 3
+NetFunction     equ 0
 
 NetShort        equ 0   ; for development
 
